@@ -1,0 +1,77 @@
+# Git файлы - не нужны в образе
+.git
+.gitignore
+.gitattributes
+
+
+# Python временные файлы
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.pyc
+*.pyo
+*.pyd
+
+
+# Виртуальные окружения - не копируем, т.к. устанавливаем в образе
+venv/
+env/
+ENV/
+.venv/
+virtualenv/
+
+
+# IDE и редакторы
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+
+# Секретные данные
+.env
+*.key
+*.pem
+secrets/
+
+
+# Docker файлы
+Dockerfile
+.dockerignore
+docker-compose.yml
+*.dockerfile
+
+
+# Документация
+README.md
+CHANGELOG.md
+LICENSE
+docs/
+*.md
+
+
+# Тесты - не нужны в production
+tests/
+test_*.py
+*_test.py
+.pytest_cache/
+.coverage
+htmlcov/
+
+
+# Логи и временные файлы
+*.log
+logs/
+tmp/
+temp/
+
+
+# Дистрибутивы и сборки
+dist/
+build/
+*.egg-info/
+*.egg
